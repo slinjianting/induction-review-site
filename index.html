@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN" data-site-root="./">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>数学归纳法复习站</title>
+  <script src="./assets/courses.js?v=20261201-1"></script>
+  <script src="./assets/course-shell.js?v=20261201-1"></script>
+  <script src="./assets/animations.js?v=20261201-1"></script>
+  <script src="./assets/lesson-kit.js?v=20261201-1"></script>
+  <script src="./assets/content.js?v=20261201-1"></script>
+  <link rel="stylesheet" href="./assets/course.css?v=20261201-1">
+</head>
+<body class="hub-page">
+  <a class="skip-link" href="#hub-content">跳到正文</a>
+  <header class="topbar">
+    <a class="brand" href="./index.html" aria-label="数学归纳法复习站首页">
+      <span class="brand-mark" aria-hidden="true">ℕ</span>
+      <span class="brand-copy">
+        <span class="brand-title">数学归纳法复习站</span>
+        <span class="brand-subtitle" lang="en">Mathematical Induction Review</span>
+      </span>
+    </a>
+    <div class="top-actions">
+      <a class="button secondary small" data-hub-continue href="#" hidden>继续上次学习</a>
+      <div data-theme-control></div>
+    </div>
+  </header>
+
+  <main id="hub-content" class="hub-main">
+    <section class="hub-hero">
+      <div>
+        <div class="eyebrow">MFC · ALGEBRA · CHAPTER 2 REVIEW</div>
+        <h1>知道大概步骤，还不扎实的时候，就从这里补</h1>
+        <p class="lede lang-zh">这不是再写一套答案集。你已经知道有普通归纳和强归纳，也记得大概要写基础步和归纳步。四站的任务是：先判断该用哪一种，再把步骤写对，然后把教材没起名的强归纳写熟，最后按缺口重练几道最能暴露问题的题。答案先藏起来：先判断、先写骨架，再展开对照。</p>
+        <p class="lede lang-en" lang="en">This is a review, not another answer key. Choose the form first, write the steps correctly, learn the unnamed strong principle, then revisit a few official questions by writing a skeleton before comparing.</p>
+        <div class="hub-actions">
+          <a class="button" href="./diagnose/index.html">从第 1 站开始</a>
+          <a class="button secondary" href="#stations">看四站安排</a>
+        </div>
+      </div>
+      <aside class="hub-hero-note">
+        <strong>进度保存在本机</strong>
+        <p>主题、语言、完成标记和草稿都写在浏览器的本地存储里，不会上传。若浏览器不允许本地文件使用存储，页面仍可离线阅读，只是刷新后草稿不会保留。</p>
+      </aside>
+    </section>
+
+    <section class="howto-card" aria-labelledby="howto-title">
+      <h2 id="howto-title">这份复习课怎么用</h2>
+      <ol>
+        <li>按 1 到 4 站的顺序走。每站开头都有一张可点击的知识网络。</li>
+        <li>中文是主讲述。需要看英文原句时，把右上角语言调成「双语」或 English。定理陈述尽量与讲义一致。</li>
+        <li>诊断题和综合练习都会先留下作答栏。请先写再看要点。展开后看到的是判断要点或骨架，不是把官方 10 题完整解答重新摊开。</li>
+        <li>自编的例题、诊断题和自编解答都会标明「自编，不是官方题目 / 官方答案」。官方材料也会标明来源。</li>
+        <li>本站不编造考试范围、分数或学院规定。完整官方解答仍以旁边文件夹里的 PDF 为准。</li>
+      </ol>
+    </section>
+
+    <section class="must-know" aria-labelledby="must-know-title">
+      <h2 id="must-know-title">全程记住的 6 件事</h2>
+      <ol>
+        <li>这套讲义里的 ℕ 从 1 开始。定理 2.2 的基础步是 P(1)，不是 P(0)。</li>
+        <li>教材把整句 P(n) 叫做 induction hypothesis。许多书把「假设 P(k) 成立」才叫归纳假设。这是术语陷阱，不是两种原理。</li>
+        <li>四种走法：定理 2.2（从 1 向前一格）、定理 2.4（起点改成 m）、向下归纳（从 m 向更小的整数走）、强归纳（假设写成从起点到 k 的整段）。</li>
+        <li>强归纳就是官方解答在 Question 6 里称作 total/complete induction 的那条原理。教材正文没有给它起名，但第 5 章和作业里都在用。</li>
+        <li>写完后问三句：基础步的数字对不对、归纳步有没有真用到假设、相邻两步的范围接得上吗？</li>
+        <li>基础步验再多也不能代替归纳步；枚举不是证明。</li>
+      </ol>
+    </section>
+
+    <section class="path-card" aria-labelledby="path-title">
+      <div class="path-title" id="path-title">
+        <h2>四站依赖链</h2>
+        <p>点击节点进入对应一站。</p>
+      </div>
+      <div class="path">
+        <a class="path-node" href="./diagnose/index.html"><span>01</span><strong>诊断<br>先判断用哪一种</strong></a>
+        <span class="path-arrow" aria-hidden="true">→</span>
+        <a class="path-node" href="./write/index.html"><span>02</span><strong>写对<br>陈述、起点、衔接</strong></a>
+        <span class="path-arrow" aria-hidden="true">→</span>
+        <a class="path-node" href="./strong/index.html"><span>03</span><strong>强归纳<br>整段假设</strong></a>
+        <span class="path-arrow" aria-hidden="true">→</span>
+        <a class="path-node" href="./practice/index.html"><span>04</span><strong>综合<br>先写骨架</strong></a>
+      </div>
+    </section>
+
+    <section id="stations" aria-labelledby="station-title">
+      <div class="hub-section-heading" style="margin-bottom: 1rem;">
+        <div class="section-number">FOUR STATIONS</div>
+        <h2 id="station-title">课程站次</h2>
+      </div>
+      <div class="station-grid" data-week-grid></div>
+    </section>
+
+    <section class="source-index" aria-labelledby="source-title">
+      <h2 id="source-title">用到的已有材料</h2>
+      <p>讲义、官方练习和官方解答都还在上一级的 <code>Algebra</code> 文件夹里。本站不修改那些文件。</p>
+      <ul class="source-list">
+        <li>官方讲义：<a href="../Lecture-Notes.pdf"><code>Lecture-Notes.pdf</code></a>，Amin Farjudian，2026–2027，第 2 章印刷页 11–14</li>
+        <li>官方练习：<a href="../02-Mathematical_Induction.pdf"><code>02-Mathematical_Induction.pdf</code></a></li>
+        <li>官方解答：<a href="../02-Mathematical_Induction-Solution.pdf"><code>02-Mathematical_Induction-Solution.pdf</code></a></li>
+        <li>自编中文思路解答（不是官方答案）：<a href="../week2_数学归纳法_作业答案.pdf"><code>week2_数学归纳法_作业答案.pdf</code></a></li>
+        <li>较早的复习笔记：<a href="../归纳法与强归纳法_复习.md"><code>归纳法与强归纳法_复习.md</code></a></li>
+        <li>Assessment 02 原题：<a href="../MAM_ICS.pdf"><code>MAM_ICS.pdf</code></a>（第 (2) 题要求用 strong induction）</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="hub-footer">数学归纳法复习站 · 离线本地页面 · 用浏览器直接打开 index.html 即可</footer>
+</body>
+</html>
